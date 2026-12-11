@@ -1,0 +1,34 @@
+name: 功能建议
+description: 提出新功能或使用体验上的改进
+title: "[Feature] "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 使用场景
+      description: 你在什么情况下需要这个功能
+    validations:
+      required: true
+  - type: textarea
+    id: expectation
+    attributes:
+      label: 期望的效果
+      description: 描述你希望程序如何表现，越具体越好
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 现有替代方案
+      description: 目前你如何绕过这个问题
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: 补充信息
+      description: 参考截图、类似软件的示例等
+    validations:
+      required: false

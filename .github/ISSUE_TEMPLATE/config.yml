@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 使用说明
+    url: https://github.com/KaryoYou/LabelStudio#readme
+    about: 先查看 README 中的功能说明与打印提示
+  - name: 贡献指南
+    url: https://github.com/KaryoYou/LabelStudio/blob/main/CONTRIBUTING.md
+    about: 构建、测试与提交代码的约定

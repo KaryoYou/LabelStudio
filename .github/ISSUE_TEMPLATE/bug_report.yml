@@ -1,0 +1,67 @@
+name: 缺陷报告
+description: 报告可复现的问题，帮助我们定位并修复
+title: "[Bug] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提交前请先搜索是否已有相同问题。涉及打印的问题，请附上打印机与纸张设置。
+  - type: textarea
+    id: summary
+    attributes:
+      label: 问题概述
+      description: 用一两句话说明发生了什么
+      placeholder: 例如：A4 横向打印时标签被裁切
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 按顺序写出操作步骤
+      placeholder: |
+        1. 打开「标签打印」
+        2. 选择模板与 Excel 数据
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望结果
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际结果
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: 运行环境
+      description: Windows 版本、程序版本或提交号、打印机型号、纸张名称与尺寸
+      placeholder: |
+        Windows 11 23H2
+        提交 fd63149
+        打印机：xxx
+        纸张：A4 横向
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: 截图或补充信息
+      description: 可拖入截图、日志或模板文件（请先脱敏公司名等敏感内容）
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认
+      options:
+        - label: 我已搜索过现有 Issue，没有找到相同问题
+          required: true
