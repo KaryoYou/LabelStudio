@@ -71,3 +71,6 @@ dotnet run --project tests\LabelStudio.SmokeTests\LabelStudio.SmokeTests.csproj
 ## 许可证
 
 本项目采用 [MIT License](LICENSE) 开源。
+
+参与贡献前请阅读 [贡献指南](CONTRIBUTING.md) 与
+[行为准则](CODE_OF_CONDUCT.md)。
