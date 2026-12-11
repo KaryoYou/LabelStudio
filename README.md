@@ -1,9 +1,5 @@
 # LabelStudio
 
-<p align="center">
-  <img src="docs/images/avatar.png" width="88" alt="LabelStudio 图标" />
-</p>
-
 标签设计与打印桌面工具：标签排版、Excel 数据绑定、预览、批量导出与打印。
 
 - 框架：**.NET Framework 4.8 + WPF**
@@ -12,6 +8,10 @@
 - 作者：**KaryoYou**
 
 UI 以 `Overview` 作为主窗体，通过菜单路由进入「标签设计」和「标签打印」两个业务页面。
+
+## 界面预览
+
+![LabelStudio 主界面](docs/images/ui-overview.png)
 
 ## 效果预览
 
