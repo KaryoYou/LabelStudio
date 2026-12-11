@@ -8,9 +8,13 @@
     <RootNamespace>LabelStudio.Presentation</RootNamespace>
     <AssemblyName>LabelStudio</AssemblyName>
     <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>app.ico</ApplicationIcon>
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
     <GenerateBindingRedirectsOutputType>true</GenerateBindingRedirectsOutputType>
   </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="app.ico" />
+  </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\LabelStudio.Domain\LabelStudio.Domain.csproj" />
     <ProjectReference Include="..\LabelStudio.Application\LabelStudio.Application.csproj" />
