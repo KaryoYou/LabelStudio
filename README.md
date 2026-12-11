@@ -11,7 +11,17 @@ UI 以 `Overview` 作为主窗体，通过菜单路由进入「标签设计」�
 
 ## 界面预览
 
+主界面：
+
 ![LabelStudio 主界面](docs/images/ui-overview.png)
+
+标签设计：
+
+![标签设计](docs/images/ui-designer.png)
+
+标签打印：
+
+![标签打印](docs/images/ui-print.png)
 
 ## 效果预览
 
