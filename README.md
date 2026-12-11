@@ -67,3 +67,7 @@ dotnet run --project tests\LabelStudio.SmokeTests\LabelStudio.SmokeTests.csproj
 - 标签纸建议在 Windows 打印机首选项中先建立与标签一致的自定义纸张。
 - 纸张选择「(不改变模板尺寸)」时，按当前模板尺寸排版；跨打印机使用前请确认纸张名称可用。
 - 旧模板中的打印机名称在本机不存在时，会显示为「（当前不可用）」，可重新选择本机打印机。
+
+## 许可证
+
+本项目采用 [MIT License](LICENSE) 开源。
