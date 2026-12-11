@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="src/LabelStudio.Domain/LabelStudio.Domain.csproj" Id="2f6e1e2a-7d5a-4c6b-9a1e-1b2c3d4e5f60" />
+  <Project Path="src/LabelStudio.Application/LabelStudio.Application.csproj" Id="3a7f2f3b-8e6b-4d7c-8b2f-2c3d4e5f6071" />
+  <Project Path="src/LabelStudio.Infrastructure/LabelStudio.Infrastructure.csproj" Id="4b8a3a4c-9f7c-4e8d-9c3a-3d4e5f607182" />
+  <Project Path="src/LabelStudio.Wpf/LabelStudio.Wpf.csproj" Id="5c9b4b5d-a08d-4f9e-ad4b-4e5f60718293" />
+  <Project Path="tests/LabelStudio.SmokeTests/LabelStudio.SmokeTests.csproj" Id="6dac5c6e-b19e-40af-be5c-5f6071829304" />
+</Solution>

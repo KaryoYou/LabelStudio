@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>LabelStudio.Application</RootNamespace>
+    <AssemblyName>LabelStudio.Application</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\LabelStudio.Domain\LabelStudio.Domain.csproj" />
+  </ItemGroup>
+</Project>

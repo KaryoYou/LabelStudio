@@ -1,0 +1,19 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+bin-debug/
+bin-release/
+
+# IDE and user settings
+.vs/
+*.suo
+.settings/
+
+# macOS metadata
+._*
+
+# Packaged binaries are not part of the source tree
+*.swf
+*.air
+*.ipa
+*.apk
